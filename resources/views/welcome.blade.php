@@ -37,6 +37,7 @@
                         >
                             Log in
                         </a>
+                            <a  href="{{  route('hello.index')  }}">Hell</a>
 
                         @if (Route::has('register'))
                             <a
