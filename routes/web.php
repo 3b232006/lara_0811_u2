@@ -12,7 +12,7 @@ use Illuminate\Support\Facades\Route;
 Route::get('r2', function () {  
     return view('welcome');     
 });*/
-Route::get('hello/{name}',   function($name)   
+Route::get('hello/{name?}',   function($name=' Everybod')   
 { 
     return   'Hello,   '.$name; 
 });
